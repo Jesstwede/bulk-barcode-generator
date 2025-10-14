@@ -1,0 +1,6 @@
+# macOS system files
+.DS_Store
+
+# PDF and CSV files I don't want tracked
+*.pdf
+*.csv
